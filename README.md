@@ -4,7 +4,13 @@
 
 ## Загрузка
 
-Скачайте архив Windows, APK Android или ZIP с прошивкой на странице [релизов](../../releases).
+| Файл | Скачать |
+| --- | --- |
+| Windows 11 x64 Portable 1.1.0 | [ZIP для Windows](../../releases/download/v1.1.0/PowerEnergyPZEMMonitor-v1.1.0-win-x64-portable.zip) |
+| Android 10 и новее, версия 1.1.1 | [APK для Android](../../releases/download/v1.1.0/PowerEnergyPZEMMonitor-v1.1.1.apk) |
+| Прошивка 1.1.0 для ESP32-C3 Super Mini, Flash 4 МиБ | [ZIP с прошивкой](../../releases/download/v1.1.0/PowerEnergyPZEMMonitor-v1.1.0-ESP32-C3-firmware.zip) |
+
+[Страница выпуска v1.1.0](../../releases/tag/v1.1.0) · [Контрольные суммы SHA-256](../../releases/download/v1.1.0/SHA256SUMS.txt)
 
 - [Руководство Windows](docs/WINDOWS.md)
 - [Руководство Android](docs/ANDROID.md)
